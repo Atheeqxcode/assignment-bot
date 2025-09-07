@@ -37,45 +37,39 @@ const Main = ({ user, onLogout }) => {
           <>
             <div className="greet">
               <p>
-                <span>Hello, Dev</span>
+                <span>Iron Lady Leadership Program FAQ Bot</span>
               </p>
-              <p>How Can I Help you today?</p>
+              <p>Enabling A Million Women to Reach the Top</p>
             </div>
             <div className="cards">
               <div
                 className="card"
                 onClick={() =>
                   setInput(
-                    "Suggest Beautiful Places to see on an upcoming Road Trip"
+                    "What Programs are offered by Iron Lady Leadership Program?"
                   )
                 }
               >
-                <p>Suggest Beautiful Places to see on an upcoming Road Trip</p>
+                <p>What Programs are offered by Iron Lady Leadership Program?</p>
                 <img src={assets.compass_icon} alt="" />
               </div>
               <div
                 className="card"
-                onClick={() => setInput("Good Courses other than Engineering?")}
+                onClick={() => setInput("What is the Program duration and other details?")}
               >
-                <p>Good Courses other than Engineering?</p>
+                <p>What is the Program duration and other details?</p>
                 <img src={assets.message_icon} alt="" />
               </div>
               <div
                 className="card"
                 onClick={() =>
-                  setInput("Summarize Concept: Software Engineering")
+                  setInput("Who are mentors , Coachers or instructors of the Program?")
                 }
               >
-                <p>Summarize Concept: Software Engineering</p>
+                <p>Who are mentors , Coachers or instructors of the Program?</p>
                 <img src={assets.bulb_icon} alt="" />
               </div>
-              <div
-                className="card"
-                onClick={() => setInput("Interview Questions on MERN Stack")}
-              >
-                <p>Interview Questions on MERN Stack</p>
-                <img src={assets.code_icon} alt="" />
-              </div>
+             
             </div>
           </>
         ) : (
